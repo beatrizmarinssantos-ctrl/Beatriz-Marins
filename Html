@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Site educativo sobre sustentabilidade no desenvolvimento Front-End."
+    >
+
+    <title>EcoFront — Sustentabilidade no Front-End</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="#inicio" class="logo">
+                🌱 Eco<span>Front</span>
+            </a>
+
+            <button class="menu-button" id="menuButton" aria-label="Abrir menu">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#conceito">Conceito</a></li>
+                <li><a href="#praticas">Boas práticas</a></li>
+                <li><a href="#impacto">Impacto</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+            </ul>
+
+            <button class="theme-button" id="themeButton" aria-label="Alternar tema">
+                🌙
+            </button>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero" id="inicio">
+
+            <div class="container hero-content">
+
+                <div class="hero-text">
+
+                    <span class="tag">🌍 Tecnologia + Sustentabilidade</span>
+
+                    <h1>
+                        Desenvolva para a web.
+                        <span>Cuide do planeta.</span>
+                    </h1>
+
+                    <p>
+                        A sustentabilidade no Front-End busca criar sites
+                        rápidos, acessíveis e eficientes, reduzindo o consumo
+                        desnecessário de dados, energia e recursos.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#praticas" class="button primary">
+                            Ver boas práticas
+                        </a>
+
+                        <a href="#conceito" class="button secondary">
+                            Saiba mais
+                        </a>
+                    </div>
+
+                </div>
+
+                <div class="hero-card">
+
+                    <div class="planet">🌎</div>
+
+                    <h2>Web sustentável</h2>
+
+                    <p>
+                        Pequenas decisões no código podem contribuir para
+                        uma web mais eficiente.
+                    </p>
+
+                    <div class="mini-stats">
+
+                        <div>
+                            <strong>⚡</strong>
+                            <span>Performance</span>
+                        </div>
+
+                        <div>
+                            <strong>🌱</strong>
+                            <span>Eficiência</span>
+                        </div>
+
+                        <div>
+                            <strong>♿</strong>
+                            <span>Acessibilidade</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONCEITO -->
+        <section class="section" id="conceito">
+
+            <div class="container">
+
+                <div class="section-title">
+
+                    <span class="tag">O conceito</span>
+
+                    <h2>
+                        O que é sustentabilidade no Front-End?
+                    </h2>
+
+                    <p>
+                        É o desenvolvimento de experiências digitais que
+                        utilizam os recursos de forma consciente e eficiente.
+                    </p>
+
+                </div>
+
+
+                <div class="cards">
+
+                    <article class="card">
+
+                        <div class="card-icon">⚡</div>
+
+                        <h3>Performance</h3>
+
+                        <p>
+                            Sites mais rápidos podem reduzir processamento,
+                            transferência de dados e consumo de energia.
+                        </p>
+
+                    </article>
+
+
+                    <article class="card">
+
+                        <div class="card-icon">📦</div>
+
+                        <h3>Menos dados</h3>
+
+                        <p>
+                            Arquivos menores e imagens otimizadas ajudam a
+                            diminuir a quantidade de dados transferidos.
+                        </p>
+
+                    </article>
+
+
+                    <article class="card">
+
+                        <div class="card-icon">♿</div>
+
+                        <h3>Acessibilidade</h3>
+
+                        <p>
+                            Uma web sustentável também deve ser inclusiva e
+                            permitir que diferentes pessoas utilizem os sites.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- BOAS PRÁTICAS -->
+        <section class="section green-section" id="praticas">
+
+            <div class="container">
+
+                <div class="section-title">
+
+                    <span class="tag">Na prática</span>
+
+                    <h2>Boas práticas para um Front-End sustentável</h2>
+
+                    <p>
+                        Algumas mudanças simples podem tornar seu projeto
+                        mais eficiente.
+                    </p>
+
+                </div>
+
+
+                <div class="practice-list">
+
+                    <article class="practice">
+
+                        <span class="number">01</span>
+
+                        <div>
+                            <h3>Otimize imagens</h3>
+
+                            <p>
+                                Utilize formatos modernos como WebP ou AVIF,
+                                defina tamanhos adequados e evite imagens
+                                maiores do que o necessário.
+                            </p>
+                        </div>
+
+                    </article>
+
+
+                    <article class="practice">
+
+                        <span class="number">02</span>
+
+                        <div>
+                            <h3>Reduza JavaScript</h3>
+
+                            <p>
+                                Evite bibliotecas e scripts desnecessários.
+                                Carregue apenas os recursos que realmente
+                                serão utilizados.
+                            </p>
+                        </div>
+
+                    </article>
+
+
+                    <article class="practice">
+
+                        <span class="number">03</span>
+
+                        <div>
+                            <h3>Utilize CSS eficiente</h3>
+
+                            <p>
+                                Remova estilos que não são utilizados e
+                                mantenha o código organizado e otimizado.
+                            </p>
+                        </div>
+
+                    </article>
+
+
+                    <article class="practice">
+
+                        <span class="number">04</span>
+
+                        <div>
+                            <h3>Priorize conteúdo</h3>
+
+                            <p>
+                                Mostre primeiro o conteúdo essencial e evite
+                                elementos que adicionem processamento sem
+                                trazer benefícios reais ao usuário.
+                            </p>
+                        </div>
+
+                    </article>
+
+
+                    <article class="practice">
+
+                        <span class="number">05</span>
+
+                        <div>
+                            <h3>Melhore a acessibilidade</h3>
+
+                            <p>
+                                Utilize HTML semântico, contraste adequado,
+                                textos alternativos e navegação por teclado.
+                            </p>
+                        </div>
+
+                    </article>
+
+
+                    <article class="practice">
+
+                        <span class="number">06</span>
+
+                        <div>
+                            <h3>Evite carregamentos desnecessários</h3>
+
+                            <p>
+                                Faça lazy loading quando apropriado e carregue
+                                recursos somente quando forem necessários.
+                            </p>
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- IMPACTO -->
+        <section class="section" id="impacto">
+
+            <div class="container">
+
+                <div class="impact-grid">
+
+                    <div class="impact-text">
+
+                        <span class="tag">Por que isso importa?</span>
+
+                        <h2>
+                            A web também consome recursos.
+                        </h2>
+
+                        <p>
+                            Cada acesso a um site envolve dispositivos,
+                            redes e servidores. Quanto mais dados precisam
+                            ser processados e transferidos, maior pode ser
+                            o consumo de recursos.
+                        </p>
+
+                        <p>
+                            Por isso, desenvolver interfaces eficientes é
+                            uma maneira de contribuir para uma experiência
+                            digital mais consciente.
+                        </p>
+
+                    </div>
+
+
+                    <div class="impact-box">
+
+                        <h3>Seu site é eficiente?</h3>
+
+                        <p>
+                            Responda às perguntas abaixo e veja uma
+                            pontuação educativa.
+                        </p>
+
+                        <div class="progress-container">
+
+                            <div class="progress-bar">
+                                <div id="progress"></div>
+                            </div>
+
+                            <strong id="score">0%</strong>
+
+                        </div>
+
+                        <button class="button primary" id="calculateButton">
+                            Avaliar práticas
+                        </button>
+
+                        <p class="result" id="result"></p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CHECKLIST -->
+        <section class="section checklist-section">
+
+            <div class="container">
+
+                <div class="section-title">
+
+                    <span class="tag">Checklist</span>
+
+                    <h2>Checklist de Front-End sustentável</h2>
+
+                    <p>
+                        Confira alguns pontos importantes antes de publicar
+                        seu projeto.
+                    </p>
+
+                </div>
+
+
+                <div class="checklist">
+
+                    <label>
+                        <input type="checkbox" class="check">
+                        <span>Imagens estão otimizadas</span>
+                    </label>
+
+                    <label>
+                        <input type="checkbox" class="check">
+                        <span>CSS não utilizado foi removido</span>
+                    </label>
+
+                    <label>
+                        <input type="checkbox" class="check">
+                        <span>JavaScript foi reduzido</span>
+                    </label>
+
+                    <label>
+                        <input type="checkbox" class="check">
+                        <span>O site funciona bem em dispositivos móveis</span>
+                    </label>
+
+                    <label>
+                        <input type="checkbox" class="check">
+                        <span>O conteúdo possui boa acessibilidade</span>
+                    </label>
+
+                    <label>
+                        <input type="checkbox" class="check">
+                        <span>Recursos são carregados de forma eficiente</span>
+                    </label>
+
+                </div>
+
+
+                <div class="check-result">
+
+                    <span>Progresso:</span>
+
+                    <strong id="checkCount">0 de 6</strong>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SOBRE -->
+        <section class="section about-section" id="sobre">
+
+            <div class="container about">
+
+                <div>
+
+                    <span class="tag">Sobre o projeto</span>
+
+                    <h2>
+                        Uma web melhor começa no código.
+                    </h2>
+
+                </div>
+
+                <div>
+
+                    <p>
+                        O EcoFront é um projeto educativo criado para
+                        apresentar conceitos de sustentabilidade aplicados
+                        ao desenvolvimento Front-End.
+                    </p>
+
+                    <p>
+                        A ideia é mostrar que performance, acessibilidade,
+                        simplicidade e eficiência podem fazer parte do
+                        processo de desenvolvimento desde o início.
+                    </p>
+
+                    <a
+                        href="https://sustainablewebdesign.org/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="external-link"
+                    >
+                        Saiba mais sobre Sustainable Web Design →
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <div>
+                <a href="#inicio" class="logo">
+                    🌱 Eco<span>Front</span>
+                </a>
+
+                <p>
+                    Tecnologia consciente para uma web mais sustentável.
+                </p>
+            </div>
+
+
+            <div class="footer-links">
+
+                <a href="#inicio">Início</a>
+                <a href="#conceito">Conceito</a>
+                <a href="#praticas">Práticas</a>
+                <a href="#impacto">Impacto</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="copyright">
+            © 2026 EcoFront — Projeto educacional.
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
